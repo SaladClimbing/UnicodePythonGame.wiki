@@ -1,0 +1,1 @@
+Using the arrow keys allows you to move your character.
